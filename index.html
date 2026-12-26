@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Rohit AI video portfolio</title>
+<meta name="description" content="Rohit makes AI-generated and AI-edited Reels, YouTube Shorts and long YouTube videos.">
+<meta property="og:title" content="Rohit, AI video generation and editing"><meta property="og:description" content="Reels, YouTube Shorts and long YouTube videos."><meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b2f6b'/%3E%3Cpath d='M12 9l11 7-11 7z' fill='%237cc8f2'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#dcc7a6,#0a1f42);--ink:light-dark(#0b2450,#f3e8d6);--deep:light-dark(#0b2f6b,#061430);--on:#f8efe0;--sky:#7cc8f2;--soft:light-dark(#ecdfc8,#122c58);--line:light-dark(#0b245040,#f3e8d640)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Outfit,"Avenir Next",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 24px;padding:10px max(5vw,16px)}
+nav b{font-size:22px;font-weight:600;margin-right:auto}
+nav a{color:inherit;min-height:44px;display:flex;align-items:center;text-underline-offset:5px}
+h1,h2,h3,p,ul,dl,dd{margin:0}h1,h2,h3{font-weight:600;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(34px,5.2vw,52px)}h2{font-size:clamp(30px,4vw,42px)}h3{font-size:23px}
+p{max-width:60ch}small{font-size:14px}
+.hero{padding-top:20px;padding-bottom:0}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,330px);gap:clamp(20px,6vw,90px);align-items:center;padding-bottom:28px}
+.say{display:grid;gap:20px;justify-items:start}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:0;border-radius:6px;background:light-dark(#0b2f6b,#7cc8f2);color:light-dark(#f8efe0,#061430);font:500 17px Outfit,system-ui,sans-serif;cursor:pointer;text-decoration:none}
+video{display:block;width:100%;aspect-ratio:9/16;background:#cdb695;border-radius:10px;box-shadow:0 24px 50px -20px #0b245099}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.edit{background:var(--deep);color:var(--on);padding:18px max(5vw,16px) 26px}
+.now{display:flex;justify-content:space-between;gap:16px;padding-bottom:12px}
+.now span:last-child{font-variant-numeric:tabular-nums;flex:none}
+#line{position:relative;display:flex;gap:3px}
+#line button{height:clamp(76px,10vw,120px);padding:0;border:0;border-radius:4px;background-size:cover;background-position:50% 25%;cursor:pointer;opacity:.6}
+#line button[aria-current=true],#line button:hover{opacity:1}
+#head{position:absolute;top:-8px;bottom:-8px;left:0;width:3px;background:var(--sky);pointer-events:none}
+.film{display:grid;gap:32px}.lead{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 60px;align-items:end}
+#acts{display:flex;gap:20px;list-style:none;padding:0}
+#acts li{display:grid;gap:10px;align-content:start}
+.pics{display:flex;gap:4px;height:300px}.pics img{flex:1 1 0;width:0;height:100%;object-fit:cover;object-position:50% 30%;border-radius:4px}
+.do{background:var(--soft)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 48px;margin-top:36px}.three div{display:grid;gap:12px;align-content:start;border-top:1px solid var(--line);padding-top:18px}
+.yt{padding-block:clamp(40px,6vw,88px)}.yt p{margin-top:14px}.vids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 24px;margin-top:32px}.vids a{color:inherit;text-decoration:none;display:grid;gap:10px;align-content:start;font-weight:500}.vids a:hover span{text-decoration:underline}.vids img{width:100%;height:auto;border-radius:6px;display:block}.vids u{color:var(--sky);font-weight:400}
+.how{background:var(--deep);color:var(--on)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:36px}
+.steps div{display:grid;gap:10px;align-content:start;border-top:3px solid var(--sky);padding-top:16px}
+.talk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 70px}
+dl div{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap;padding:14px 0;border-top:1px solid var(--line)}dt{font-weight:600}dd{overflow-wrap:anywhere}dd a{color:inherit}
+footer{padding:0 max(5vw,16px) 28px}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}#acts{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}#acts li{grid-column:span 2}#acts li:nth-child(3){grid-column:1/-1;order:3}#acts li:nth-child(-n+2){grid-column:span 3}#acts li:nth-child(n+4){grid-column:span 3;order:4}.pics{height:230px}}
+@media(max-width:600px){.top,.lead,.three,.talk{grid-template-columns:minmax(0,1fr)}.top video{width:min(74vw,300px);margin:auto}nav b{width:100%}nav{gap:0 20px}#line{gap:2px}.pics{height:190px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:600px){.vids{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<nav><b>Rohit</b><a href="#film">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
+<main>
+<section class="band hero"><div class="in top">
+<div class="say"><h1>AI video generation and editing for Reels, Shorts and YouTube</h1>
+<p>I'm Rohit, a freelance video creator. I generate footage with AI, then cut it into a finished video with captions, sound and an end card.</p>
+<button class="btn" id="play">Play the skincare ad</button>
+<small>19 seconds, vertical, with sound</small></div>
+<video id="v" src="media/skincare-ad.mp4" poster="media/shot3.jpg" controls playsinline preload="metadata" aria-label="Skincare ad"></video>
+</div></section>
+<section class="edit" aria-label="Timeline of the ad"><div class="in"><div class="now"><span id="what">Pick a shot to jump to it</span><span id="time">0.0 / 19.0 s</span></div><div id="line"><i id="head"></i></div></div></section>
+<section class="band" id="film"><div class="in film">
+<div class="lead"><h2>A skincare ad in ten shots</h2><p>A concept ad for a gentle face cleanser. One man, one room and one light hold from the first shot to the last, so ten separate clips play as a single film.</p></div>
+<ol id="acts"></ol>
+<small>Concept piece made with AI. Cetaphil is a trademark of its owner.</small></div></section>
+<section class="edit yt" id="youtube"><div class="in"><h2>From my YouTube channel</h2><p>Two long videos from Haman Tech. Click a picture to watch it on YouTube.</p><div class="vids"><a href="https://youtu.be/eEMOfMGZTWw"><img src="media/yt-charger.jpg" alt="" width="1280" height="720"><span>They Found CLAY Inside This Phone Charger</span><u>youtu.be/eEMOfMGZTWw</u></a><a href="https://youtu.be/KGX9lIslX6Q"><img src="media/yt-drive.jpg" alt="" width="1280" height="720"><span>They Found METAL WEIGHTS Inside This 16TB Drive</span><u>youtu.be/KGX9lIslX6Q</u></a></div></div></section>
+<section class="band do" id="services"><div class="in"><h2>What I can make for you</h2><div class="three"><div><h3>Instagram Reels</h3><p>Vertical videos and product ads, made from AI footage, your own clips or both.</p></div><div><h3>YouTube Shorts</h3><p>A quick hook, one idea and captions people can follow with the sound off.</p></div><div><h3>YouTube long videos</h3><p>Full edits with a clear structure, AI B-roll, captions, music and clean sound.</p></div></div><p style="margin-top:32px">Each one can be AI-generated from an idea, edited from your footage, or a mix of the two.</p></div></section>
+<section class="band how" id="process"><div class="in"><h2>How a project runs</h2><div class="steps">
+<div><h3>Brief</h3><p>You send the product, the audience and where the video will run.</p></div>
+<div><h3>Shot plan</h3><p>You see the script and the shots before any footage is made.</p></div>
+<div><h3>Generate and edit</h3><p>I make the clips, replace the weak ones and cut the rest together.</p></div>
+<div><h3>Review and delivery</h3><p>You comment on a full draft, then get the final file in the format you need.</p></div></div></div></section>
+<section class="band" id="contact"><div class="in talk"><div><h2>Tell me about your video</h2><p style="margin-top:18px">Send the product or topic, the length you want and your deadline.</p></div>
+<dl><div><dt>Phone</dt><dd><a href="tel:+919024455370">+91 90244 55370</a></dd></div><div><dt>Email</dt><dd><a href="mailto:f20241191@pilani.bits-pilani.ac.in">f20241191@pilani.bits-pilani.ac.in</a></dd></div></dl></div></section>
+</main><footer><div class="in"><small>Rohit, AI video generation and editing</small></div></footer>
+<script>{
+const $=i=>document.getElementById(i),v=$('v'),end=19.03;
+const shots=[[0,'He talks about his skin problem'],[1.92,'Close-up on the cheek'],[4,'He holds up the cleanser'],[6,'Pack shot'],[8,'Applying it'],[9.92,'Rinse: cleanses gently'],[11.96,'Towel: keeps skin hydrated'],[14,'Result: suitable for sensitive skin'],[15.96,'He recommends it'],[17.46,'Brand end card']];
+const acts=[['Problem','0 to 4 s','Face first, product later. The viewer sees the concern before the brand.',[1,2],4],['Product','4 to 8 s','The bottle in his hand, then alone in the same sunlight.',[3,4],4],['Proof','8 to 16 s','Apply, rinse, dry, done. One short caption per benefit.',[5,6,7,8],8],['Verdict','16 to 17.5 s','Back to his face and the bottle.',[9],2.6],['End card','17.5 to 19 s','Logo, line and three benefits.',[10],2.6]];
+$('line').insertAdjacentHTML('afterbegin',shots.map(([t,n],i)=>`<button style="flex:${((shots[i+1]||[end])[0]-t).toFixed(2)} 1 0;background-image:url(media/shot${i+1}.jpg)" aria-label="Shot ${i+1}: ${n}" title="${n}"></button>`).join(''));
+$('acts').innerHTML=acts.map(([h,t,p,s,f])=>`<li style="flex:${f} 1 0"><div class="pics">${s.map(n=>`<img src="media/shot${n}.jpg" alt="${shots[n-1][1]}">`).join('')}</div><h3>${h}</h3><small>${t}</small><p>${p}</p></li>`).join('');
+const btn=[...$('line').querySelectorAll('button')];
+const show=()=>{const t=v.currentTime,i=shots.findLastIndex(s=>s[0]<=t+.03);btn.forEach((b,k)=>b.setAttribute('aria-current',k===i));$('what').textContent=shots[i][1];$('time').textContent=t.toFixed(1)+' / 19.0 s';const b=btn[i],a=shots[i][0],z=(shots[i+1]||[end])[0];$('head').style.left=b.offsetLeft+b.offsetWidth*Math.min(1,Math.max(0,(t-a)/(z-a)))+'px'};
+const loop=()=>{show();if(!v.paused)requestAnimationFrame(loop)};
+const go=()=>v.play().catch(()=>{$('what').textContent='Press play on the video to start'});
+// If the host can't serve parts of the file, load it whole so that jumping between shots works.
+const at=async t=>{if(t&&v.readyState&&!(v.seekable.length&&v.seekable.end(0)>1)&&!v.src.startsWith('blob:')){$('what').textContent='Loading the video';try{const b=await(await fetch('media/skincare-ad.mp4')).blob();v.src=URL.createObjectURL(b);await new Promise(r=>v.addEventListener('loadedmetadata',r,{once:true}))}catch{}}v.currentTime=t;go()};
+btn.forEach((b,i)=>b.onclick=()=>at(shots[i][0]+.04));
+$('play').onclick=()=>{at(0);v.scrollIntoView({block:'nearest'})};
+v.addEventListener('play',loop);v.addEventListener('seeked',show);addEventListener('resize',()=>{if(v.currentTime)show()});
+}</script></body></html>
